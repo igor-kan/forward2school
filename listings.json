@@ -1,0 +1,18 @@
+[
+  {
+    "listing": "/posts/index.html",
+    "items": [
+      "/posts/the-architects-mindset-mastering/index.html",
+      "/posts/the-architecture-of-academic-mastery/index.html",
+      "/posts/coming-soon/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/posts/the-architects-mindset-mastering/index.html",
+      "/posts/the-architecture-of-academic-mastery/index.html",
+      "/posts/coming-soon/index.html"
+    ]
+  }
+]

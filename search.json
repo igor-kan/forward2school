@@ -1,0 +1,240 @@
+[
+  {
+    "objectID": "posts/the-architecture-of-academic-mastery/index.html",
+    "href": "posts/the-architecture-of-academic-mastery/index.html",
+    "title": "The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning",
+    "section": "",
+    "text": "NoteOriginally published on Substack\n\n\n\nThis is the Quarto edition of “The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning”, first published 2026-01-31 on Forward to School. It preserves the original essay and adds expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.\nTo excel in any rigorous academic environment, one must transition from a passive recipient of information to an active architect of their own understanding. This process begins with a fundamental commitment to physical and mental presence. Attending every class and lecture is not merely about fulfilling a requirement; it is about immersing oneself in the environment where the nuance of a subject is most visible. Being present allows a student to capture the instructor’s emphasis, tone, and the specific questions of peers, all of which provide a roadmap for what is truly essential in the curriculum."
+  },
+  {
+    "objectID": "posts/the-architecture-of-academic-mastery/index.html#the-foundation-of-pre-lecture-preparation",
+    "href": "posts/the-architecture-of-academic-mastery/index.html#the-foundation-of-pre-lecture-preparation",
+    "title": "The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning",
+    "section": "The Foundation of Pre-Lecture Preparation",
+    "text": "The Foundation of Pre-Lecture Preparation\nPreparation for these lectures is vital for meaningful engagement. Before stepping into the classroom, a student should review the syllabus and skim the upcoming material to prime the brain for new concepts. This “priming” allows the mind to recognize key terms and frameworks during the actual lecture, reducing the cognitive load of processing entirely new information in real-time. By the time the instructor begins speaking, the student should already have a general sense of the topic’s landscape, allowing them to focus on the “why” and “how” rather than just the “what.”"
+  },
+  {
+    "objectID": "posts/the-architecture-of-academic-mastery/index.html#the-art-of-active-note-taking-and-synthesis",
+    "href": "posts/the-architecture-of-academic-mastery/index.html#the-art-of-active-note-taking-and-synthesis",
+    "title": "The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning",
+    "section": "The Art of Active Note-Taking and Synthesis",
+    "text": "The Art of Active Note-Taking and Synthesis\nWhen the lecture begins, the initial notes taken should serve as a raw transcript of ideas. However, the real learning occurs after the session through the disciplined practice of recopying those notes. This should not be a mindless duplication but a translation. By rewriting notes in full sentences and using one’s own words, a student identifies gaps in their logic and forces the mind to process information deeply. Adding specific details, supporting examples, and clarifications during this stage transforms a skeletal outline into a robust personal reference that reflects a true grasp of the material."
+  },
+  {
+    "objectID": "posts/the-architecture-of-academic-mastery/index.html#leveraging-the-academic-community",
+    "href": "posts/the-architecture-of-academic-mastery/index.html#leveraging-the-academic-community",
+    "title": "The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning",
+    "section": "Leveraging the Academic Community",
+    "text": "Leveraging the Academic Community\nAcademic success is rarely a solitary pursuit, and a student should leverage the intellectual community surrounding them. Discussing the material with teaching staff, professors, and teaching assistants (TAs) during office hours provides clarity on complex issues that cannot be resolved alone. Furthermore, engaging in dialogue with classmates fosters a collaborative environment where explaining a concept to another person serves to solidify one’s own mastery. If a problem or a misunderstanding arises, addressing it immediately through these channels prevents the accumulation of “knowledge debt” that can become overwhelming by exam season."
+  },
+  {
+    "objectID": "posts/the-architecture-of-academic-mastery/index.html#interactive-textbook-mastery",
+    "href": "posts/the-architecture-of-academic-mastery/index.html#interactive-textbook-mastery",
+    "title": "The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning",
+    "section": "Interactive Textbook Mastery",
+    "text": "Interactive Textbook Mastery\nWhen it comes to individual study, the textbook should be approached as an interactive tool rather than a narrative to be read. Reading should always be performed with pen and paper in hand. This tactile engagement allows for the mapping of concepts, the derivation of formulas or arguments, and the immediate summarization of sections. Beyond reading, the diligent completion of assigned homework and exercises is the baseline for competence. To achieve excellence, a student must push further by tackling non-assigned problems or analyzing supplementary texts. This extra practice builds the pattern recognition and technical fluency necessary for high-level problem-solving across any field of study."
+  },
+  {
+    "objectID": "posts/the-architecture-of-academic-mastery/index.html#advanced-self-testing-and-problem-creation",
+    "href": "posts/the-architecture-of-academic-mastery/index.html#advanced-self-testing-and-problem-creation",
+    "title": "The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning",
+    "section": "Advanced Self-Testing and Problem Creation",
+    "text": "Advanced Self-Testing and Problem Creation\nThe most advanced stage of study involves the creation of original material. By designing one’s own problems and drafting potential exam questions, a student adopts the perspective of the evaluator. This requires a comprehensive understanding of how different topics intersect and how they might be tested under pressure. Utilizing these textbook techniques—active reading, expansive problem-solving, and self-testing—ensures that the student is not just memorizing facts but is building a flexible and durable intellectual framework capable of withstanding the rigors of higher education.\n\nSources and References\n\nBrown, P. C., Roediger, H. L., & McDaniel, M. A. (2014). Make It Stick: The Science of Successful Learning. Belknap Press.\nDunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T. (2013). “Improving Students’ Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology.” Psychological Science in the Public Interest, 14(1), 4-58.\nNewport, C. (2006). How to Become a Straight-A Student: The Unconventional Strategies Real College Students Use to Score High While Studying Less. Three Rivers Press.\nOakley, B. (2014). A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra). TarcherPerigee.\n\n\n\n\n\n\n\nTipExpanded in this Quarto edition\n\n\n\nThis companion operationalizes the essay’s study cycle: a before/during/after table, an illustrative retention model in LaTeX, a spaced-review schedule with a runnable script, and a weekly planner."
+  },
+  {
+    "objectID": "posts/the-architecture-of-academic-mastery/index.html#the-study-cycle-as-a-table",
+    "href": "posts/the-architecture-of-academic-mastery/index.html#the-study-cycle-as-a-table",
+    "title": "The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning",
+    "section": "The study cycle as a table",
+    "text": "The study cycle as a table\n\n\n\n\n\n\n\n\nPhase\nAction\nWhy it works\n\n\n\n\nBefore class\nSkim the syllabus and upcoming reading; list 3 questions\nPriming: new terms become recognizable anchors\n\n\nDuring class\nCapture a raw transcript of ideas; mark emphasis and peer questions\nPreserves instructor cues about what matters\n\n\nAfter class\nRecopy notes in full sentences in your own words\nTranslation forces gap detection\n\n\nWeekly\nSolve unassigned problems; self-quiz from memory\nRetrieval practice and transfer\n\n\nExam prep\nDraft your own exam questions\nAdopts the evaluator’s perspective"
+  },
+  {
+    "objectID": "posts/the-architecture-of-academic-mastery/index.html#an-illustrative-retention-model",
+    "href": "posts/the-architecture-of-academic-mastery/index.html#an-illustrative-retention-model",
+    "title": "The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning",
+    "section": "An illustrative retention model",
+    "text": "An illustrative retention model\nA common toy model of forgetting treats retention after \\(t\\) days as exponential decay with a stability constant \\(S\\):\n\\[\nR(t) = e^{-t/S}\n\\]\nEach successful review raises \\(S\\). The practical consequence is that review intervals should grow, not stay constant—exactly the logic behind spaced repetition tools."
+  },
+  {
+    "objectID": "posts/the-architecture-of-academic-mastery/index.html#spaced-review-schedule",
+    "href": "posts/the-architecture-of-academic-mastery/index.html#spaced-review-schedule",
+    "title": "The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning",
+    "section": "Spaced-review schedule",
+    "text": "Spaced-review schedule\nA simple expanding schedule (1, 3, 7, 16, 35 days after first learning) is enough to keep most material alive; the script in scripts/study_scheduler.py prints concrete dates:\nfrom datetime import date, timedelta\n\ndef schedule(start, intervals=(1, 3, 7, 16, 35)):\n    return [start + timedelta(days=d) for d in intervals]\n\nif __name__ == \"__main__\":\n    for d in schedule(date(2026, 1, 31)):\n        print(d.isoformat())"
+  },
+  {
+    "objectID": "posts/the-architecture-of-academic-mastery/index.html#weekly-planner",
+    "href": "posts/the-architecture-of-academic-mastery/index.html#weekly-planner",
+    "title": "The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning",
+    "section": "Weekly planner",
+    "text": "Weekly planner\n\n\n\n\n\n\n\n\nDay\nBlock (45 min)\nFocus\n\n\n\n\nMon\nPreview + lecture notes\nPrime Wednesday’s topic\n\n\nTue\nRecopy & summarize\nTurn raw notes into sentences\n\n\nWed\nLecture + immediate 10-min recap\nCapture and consolidate\n\n\nThu\nProblem set + one challenge problem\nApply and stretch\n\n\nFri\nOffice hours / peer explanation\nResolve “knowledge debt”\n\n\nSat\nSelf-test + draft 2 exam questions\nRetrieval + evaluator view\n\n\nSun\nSpaced review of prior 3 weeks\nPrevent foundational decay"
+  },
+  {
+    "objectID": "posts/the-architecture-of-academic-mastery/index.html#checklist",
+    "href": "posts/the-architecture-of-academic-mastery/index.html#checklist",
+    "title": "The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning",
+    "section": "Checklist",
+    "text": "Checklist\n\nI reviewed the upcoming material before class.\nMy notes are rewritten in my own words, not copied.\nI asked at least one question in office hours or to a peer.\nI attempted problems beyond the assigned set.\nI tested myself without notes before checking answers.\nI scheduled the next spaced review."
+  },
+  {
+    "objectID": "posts/the-architecture-of-academic-mastery/index.html#revision-history",
+    "href": "posts/the-architecture-of-academic-mastery/index.html#revision-history",
+    "title": "The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning",
+    "section": "Revision history",
+    "text": "Revision history\n\nv1.0.0 - 01/31/2026"
+  },
+  {
+    "objectID": "posts/the-architecture-of-academic-mastery/index.html#revision-history-1",
+    "href": "posts/the-architecture-of-academic-mastery/index.html#revision-history-1",
+    "title": "The Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning",
+    "section": "Revision history",
+    "text": "Revision history\n\nv1.0.0 - 01/31/2026\nQuarto edition — expanded with code, equations, tables, and demos"
+  },
+  {
+    "objectID": "posts/index.html",
+    "href": "posts/index.html",
+    "title": "Posts",
+    "section": "",
+    "text": "Every post from Forward to School. Original publication: https://forward2school.substack.com.\n\n\n\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\nThe Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself\n\n\n\nForward to School\n\n\n\n\n\n\n2026-01-31\n\n\n\n\n\n\n\nThe Architecture of Academic Mastery: A Comprehensive Guide to Effective Learning\n\n\n\nForward to School\n\n\n\n\n\n\n2026-01-31\n\n\n\n\n\n\n\nComing soon\n\n\n\nForward to School\n\n\n\n\n\n\n2025-08-06\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Forward to School",
+    "section": "About",
+    "text": "About\nF2S explores how technology, AI, and new research are transforming education and parenting, offering practical insights and tips for thriving in a changing world."
+  },
+  {
+    "objectID": "index.html#what-you-will-find",
+    "href": "index.html#what-you-will-find",
+    "title": "Forward to School",
+    "section": "What you will find",
+    "text": "What you will find\n\nAcademic mastery\nStudy systems & note-taking\nMathematical mindset\nAI in learning\nParenting & education"
+  },
+  {
+    "objectID": "posts/coming-soon/index.html",
+    "href": "posts/coming-soon/index.html",
+    "title": "Coming soon",
+    "section": "",
+    "text": "NoteComing soon\n\n\n\nForward to School is preparing its first issues. This page will be updated as posts are published on the Substack publication."
+  },
+  {
+    "objectID": "posts/coming-soon/index.html#about-forward-to-school",
+    "href": "posts/coming-soon/index.html#about-forward-to-school",
+    "title": "Coming soon",
+    "section": "About Forward to School",
+    "text": "About Forward to School\nF2S explores how technology, AI, and new research are transforming education and parenting, offering practical insights and tips for thriving in a changing world."
+  },
+  {
+    "objectID": "posts/coming-soon/index.html#planned-themes",
+    "href": "posts/coming-soon/index.html#planned-themes",
+    "title": "Coming soon",
+    "section": "Planned themes",
+    "text": "Planned themes\n\nAcademic mastery\nStudy systems & note-taking\nMathematical mindset\nAI in learning\nParenting & education"
+  },
+  {
+    "objectID": "posts/coming-soon/index.html#original-post",
+    "href": "posts/coming-soon/index.html#original-post",
+    "title": "Coming soon",
+    "section": "Original post",
+    "text": "Original post\nThe original Substack placeholder reads: “Coming soon”."
+  },
+  {
+    "objectID": "posts/coming-soon/index.html#revision-history",
+    "href": "posts/coming-soon/index.html#revision-history",
+    "title": "Coming soon",
+    "section": "Revision history",
+    "text": "Revision history\n\nv1.0.0 - 2025-08-06"
+  },
+  {
+    "objectID": "posts/the-architects-mindset-mastering/index.html",
+    "href": "posts/the-architects-mindset-mastering/index.html",
+    "title": "The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself",
+    "section": "",
+    "text": "NoteOriginally published on Substack\n\n\n\nThis is the Quarto edition of “The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself”, first published 2026-01-31 on Forward to School. It preserves the original essay and adds expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.\nMathematics is not a talent you are born with; it is a language you learn to speak. Yet, few subjects carry as much psychological baggage as math. From the student who proudly proclaims their inability to calculate a tip to the “gifted” learner who coasts until hitting a wall in university analysis, our beliefs about ability often act as the primary saboteur of our potential. To master mathematics—whether self-studying topology or surviving calculus—one must dismantle these myths and replace them with the rigorous habits of a professional."
+  },
+  {
+    "objectID": "posts/the-architects-mindset-mastering/index.html#dismantling-the-saboteurs",
+    "href": "posts/the-architects-mindset-mastering/index.html#dismantling-the-saboteurs",
+    "title": "The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself",
+    "section": "Dismantling the Saboteurs",
+    "text": "Dismantling the Saboteurs\nThe most pervasive barrier to mathematical success is the myth of the “math brain.” Neuroplasticity research indicates that there is no innate biological ceiling that prevents a neurotypical person from understanding high-level mathematics; the brain physically changes when grappling with new concepts. When a student says, “I am not good at math,” they are actually admitting they have not practiced this specific mode of thinking enough. This belief must be replaced by a growth mindset, viewing math like weightlifting: an inability to lift a heavy weight today is not a permanent character flaw, but a signal that training is required.\nEqually dangerous is the trap of the “gifted slacker,” the student who aces early tests without studying and ties their self-worth to ease. This approach is brittle. Early mathematics is often intuitive, but advanced fields like Real Analysis or Abstract Algebra require rigorous, often tedious labor. If a student believes that struggle is a sign of stupidity rather than learning, they will crumble the moment they encounter a difficult proof. This leads to the “badge of honor” in ignorance, a defensive mechanism where people joke about being bad at math to reject the subject before it can reject them. Reframing math as a tool for independence—the logic that governs everything from physics to social media algorithms—is essential. Refusing to learn it is refusing to understand the modern world.\nFinally, many students hit a wall with proofs, claiming they can calculate answers but cannot explain them. This reveals a fundamental misunderstanding: a calculation is merely following a recipe, while a proof is explaining why the recipe works. If one cannot derive the proof, they do not truly understand the concept; they have only memorized the procedure. The fix is to stop memorizing and start asking “why,” viewing proofs not as tests, but as narratives meant to convince a skeptical peer."
+  },
+  {
+    "objectID": "posts/the-architects-mindset-mastering/index.html#the-protocol-for-mastery",
+    "href": "posts/the-architects-mindset-mastering/index.html#the-protocol-for-mastery",
+    "title": "The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself",
+    "section": "The Protocol for Mastery",
+    "text": "The Protocol for Mastery\nTrue learning requires shifting from passive “studying” to active “training.” The most effective method for this is the Feynman Technique, based on the principle that you do not know a concept until you can teach it. After reading a theorem, one should close the book and attempt to explain it on a blank sheet of paper in simple English. Any reliance on undefined jargon or vague hand-waving highlights a specific gap in knowledge that must be relearned.\nThis process requires embracing the “struggle phase.” When encountering a difficult problem, the instinct is often to seek the solution immediately. However, deep learning occurs during the struggle itself, as the brain tests and discards wrong neural pathways. A student should set a timer for at least 30 to 60 minutes before looking up a solution; bypassing this struggle robs the learner of the actual training.\nFurthermore, the brain handles concrete objects better than abstract definitions. University texts often present abstract definitions first, which is backward for learning. A student should always hunt for a prototype example to anchor the theory. If learning Linear Algebra, one should keep 2D arrows in mind; if studying Group Theory, one should visualize the symmetries of a triangle. Every abstract theorem should be tested against this concrete mental model to see what it actually looks like. Finally, because math is cumulative, students must employ spaced repetition, dedicating a portion of their time to reviewing problems they solved weeks ago to prevent foundational decay."
+  },
+  {
+    "objectID": "posts/the-architects-mindset-mastering/index.html#succeeding-in-the-university-ecosystem",
+    "href": "posts/the-architects-mindset-mastering/index.html#succeeding-in-the-university-ecosystem",
+    "title": "The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself",
+    "section": "Succeeding in the University Ecosystem",
+    "text": "Succeeding in the University Ecosystem\nIn a university setting, success often hinges on how one interacts with resources. Office hours should not be treated as a place to simply ask for help, but as a space for dialogue. A student commands respect by presenting a specific failed attempt at a proof and asking for a diagnostic of their logic, rather than a solution. This transforms the interaction from tutoring into mentorship.\nSimilarly, writing habits must change. Sloppy notation invariably leads to sloppy thinking. Homework sets should be treated like essays, using full sentences and connecting equations with logical indicators like “therefore” or “implies.” If the logic cannot be written clearly, it is not being thought clearly. Finally, while the struggle of math is solitary, the breakthrough is often social. Study groups are powerful, but only if they follow a strict sequence: students must attack the problems alone first to reach the limit of their understanding, and only then meet to compare attacks. Meeting before the individual struggle ensures reliance on the group’s strongest member and prevents individual growth.\nBeing “good at math” is ultimately not a trait, but a habit of persistence. It is the willingness to feel confused for as long as it takes to understand. The moment a student stops trying to look smart and starts trying to understand deeply, the subject opens up."
+  },
+  {
+    "objectID": "posts/the-architects-mindset-mastering/index.html#references",
+    "href": "posts/the-architects-mindset-mastering/index.html#references",
+    "title": "The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself",
+    "section": "References",
+    "text": "References\nDweck, C. S. (2006). Mindset: The New Psychology of Success. Random House.\nLockhart, P. (2009). A Mathematician’s Lament: How School Cheats Us Out of Our Most Fascinating and Imaginative Art Form. Bellevue Literary Press.\nOakley, B. (2014). A Mind for Numbers: How to Excel at Math and Science (Even If You Flunked Algebra). TarcherPerigee.\nPolya, G. (1945). How to Solve It: A New Aspect of Mathematical Method. Princeton University Press.\n\n\n\n\n\n\nTipExpanded in this Quarto edition\n\n\n\nThis companion turns the essay’s mindset reframes and study protocol into checklists, a Feynman worksheet, a calculation-vs-proof table, and a simple model of the “struggle phase.”"
+  },
+  {
+    "objectID": "posts/the-architects-mindset-mastering/index.html#saboteur-replacement",
+    "href": "posts/the-architects-mindset-mastering/index.html#saboteur-replacement",
+    "title": "The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself",
+    "section": "Saboteur → replacement",
+    "text": "Saboteur → replacement\n\n\n\n\n\n\n\nSaboteur belief\nReplacement\n\n\n\n\n“I have no math brain.”\n“Math is a trainable mode of thinking; difficulty means training.”\n\n\n“If I have to struggle, I’m not gifted.”\n“Struggle is the learning signal, not a verdict on ability.”\n\n\n“I’m bad at math” as a badge of honor\n“Refusing math means refusing to understand the modern world.”\n\n\n“I can calculate but can’t prove.”\n“A calculation follows a recipe; a proof explains why it works.”"
+  },
+  {
+    "objectID": "posts/the-architects-mindset-mastering/index.html#feynman-worksheet",
+    "href": "posts/the-architects-mindset-mastering/index.html#feynman-worksheet",
+    "title": "The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself",
+    "section": "Feynman worksheet",
+    "text": "Feynman worksheet\n\n\n\n\n\n\n\n\nStep\nPrompt\nOutput\n\n\n\n\n1\nWrite the theorem/idea at the top of a blank page\nOne-sentence statement\n\n\n2\nExplain it in plain English, no jargon\nA short paragraph\n\n\n3\nMark every fuzzy phrase or leap\nList of gaps\n\n\n4\nReturn to the source for the gaps only\nPatched explanation\n\n\n5\nCompress into an analogy or one-line summary\nSelf-test prompt"
+  },
+  {
+    "objectID": "posts/the-architects-mindset-mastering/index.html#calculation-versus-proof",
+    "href": "posts/the-architects-mindset-mastering/index.html#calculation-versus-proof",
+    "title": "The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself",
+    "section": "Calculation versus proof",
+    "text": "Calculation versus proof\n\n\n\n\n\n\n\n\n\nCalculation\nProof\n\n\n\n\nGoal\nProduce an answer\nJustify why the answer must follow\n\n\nFailure reveals\nArithmetic slip\nMissing assumption or logical gap\n\n\nHabit to build\nCheck special cases\nState hypotheses, use connectives, verify quantifiers\n\n\nTest\nDoes the number match?\nWould a skeptical peer be convinced?"
+  },
+  {
+    "objectID": "posts/the-architects-mindset-mastering/index.html#a-toy-model-of-the-struggle-phase",
+    "href": "posts/the-architects-mindset-mastering/index.html#a-toy-model-of-the-struggle-phase",
+    "title": "The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself",
+    "section": "A toy model of the “struggle phase”",
+    "text": "A toy model of the “struggle phase”\nSuppose mastery grows with productive time-on-task but only while you are actually confused, and that looking up a solution too early resets the useful attempt window. A simple illustrative model puts learned skill after a struggle of length \\(t\\) as\n\\[\nA(t) = A_{\\max}\\left(1 - e^{-t/\\tau}\\right) + \\eta \\cdot \\mathbb{1}[\\text{no hint before } t]\n\\]\nwhere \\(\\tau\\) is a learning time constant and \\(\\eta\\) is the bonus from independent struggle. The policy implication is to set a 30–60 minute timer before consulting a solution."
+  },
+  {
+    "objectID": "posts/the-architects-mindset-mastering/index.html#university-ecosystem-protocol",
+    "href": "posts/the-architects-mindset-mastering/index.html#university-ecosystem-protocol",
+    "title": "The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself",
+    "section": "University-ecosystem protocol",
+    "text": "University-ecosystem protocol\n\n\n\n\n\n\n\n\nInteraction\nWeak version\nStrong version\n\n\n\n\nOffice hours\n“I don’t get problem 3.”\n“Here is my failed attempt; where does the logic break?”\n\n\nProblem sets\nSloppy symbols, bare equations\nFull sentences, logical connectives, treated like essays\n\n\nStudy group\nMeet first, rely on strongest member\nAttempt alone to your limit, then compare attacks\n\n\nProof writing\nSkip hypotheses\nDefine domain, state assumptions, address all cases"
+  },
+  {
+    "objectID": "posts/the-architects-mindset-mastering/index.html#checklist",
+    "href": "posts/the-architects-mindset-mastering/index.html#checklist",
+    "title": "The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself",
+    "section": "Checklist",
+    "text": "Checklist\n\nI stated the theorem before trying to prove it.\nI explained it aloud or on paper without jargon.\nI identified and closed at least one specific gap.\nI kept a concrete prototype example for every abstract definition.\nI waited at least 30 minutes before looking up a solution.\nI scheduled a review of this problem in 1–2 weeks."
+  },
+  {
+    "objectID": "posts/the-architects-mindset-mastering/index.html#revision-history",
+    "href": "posts/the-architects-mindset-mastering/index.html#revision-history",
+    "title": "The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself",
+    "section": "Revision history",
+    "text": "Revision history\n\nv1.0.0 - 01/31/2026"
+  },
+  {
+    "objectID": "posts/the-architects-mindset-mastering/index.html#revision-history-1",
+    "href": "posts/the-architects-mindset-mastering/index.html#revision-history-1",
+    "title": "The Architect’s Mindset: Mastering Mathematics by Unlearning the Lies You Tell Yourself",
+    "section": "Revision history",
+    "text": "Revision history\n\nv1.0.0 - 01/31/2026\nQuarto edition — expanded with code, equations, tables, and demos"
+  }
+]
