@@ -1,0 +1,35 @@
+---
+title: "Forward to School"
+subtitle: "Technology, AI, and the future of education and parenting"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Forward to School
+### Technology, AI, and the future of education and parenting
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Forward to School](https://forward2school.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+F2S explores how technology, AI, and new research are transforming education and parenting, offering practical insights and tips for thriving in a changing world.
+
+## What you will find
+
+- Academic mastery
+- Study systems & note-taking
+- Mathematical mindset
+- AI in learning
+- Parenting & education

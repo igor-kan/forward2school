@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Technology, AI, and the future of education and parenting"
+description: "F2S explores how technology, AI, and new research are transforming education and parenting, offering practical insights and tips for thriving in a changing world."
+author: "Igor Kan"
+date: "2025-08-06"
+categories: ["Forward to School"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Forward to School** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://forward2school.substack.com).
+:::
+
+## About Forward to School
+
+F2S explores how technology, AI, and new research are transforming education and parenting, offering practical insights and tips for thriving in a changing world.
+
+## Planned themes
+
+- Academic mastery
+- Study systems & note-taking
+- Mathematical mindset
+- AI in learning
+- Parenting & education
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-06
